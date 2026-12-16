@@ -1,0 +1,82 @@
+# Dados locais: o projeto não precisa de nenhum JSON versionado
+*.json
+*.json.*
+dados/
+dados_teste/
+data/
+backups/
+backup/
+GerenciadorAcademico/
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.backup
+
+# Bytecode e caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+
+# Ambientes virtuais e configurações locais
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python-version
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Testes e cobertura
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+junit.xml
+.tox/
+.nox/
+test-results/
+
+# Distribuição, instaladores e executáveis
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+*.spec
+*.exe
+*.msi
+*.zip
+pip-wheel-metadata/
+
+# Arquivos temporários e logs
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+~$*
+*.orig
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
